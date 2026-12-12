@@ -17,3 +17,6 @@ _probe.tmp
 .idea/
 Thumbs.db
 desktop.ini
+
+# PPT 生成中间件（图表与构建脚本，需要时再生成）
+_deck_work/
